@@ -1,10 +1,6 @@
-<p align="center">
-  <img src="./season-switch.png" alt="Season Switch" width="360">
-</p>
+# Season Switch
 
-<h1 align="center">Season Switch</h1>
-
-<p align="center">在浏览器任意页面显示季节氛围场景的扩展插件</p>
+> 在浏览器任意页面显示季节氛围场景的扩展插件
 
 ## 功能介绍
 
